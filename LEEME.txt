@@ -1,0 +1,11 @@
+PRACTICA 12 - CALCULADORA WEB
+
+Este proyecto sigue la estructura y los ejemplos de código de la Clase 12:
+- index.html: estructura HTML (página 12 del PDF).
+- estilos.css: diseño mobile-first (página 13 del PDF).
+- app.js: lógica y eventos de clic/teclado (páginas 14 y 15 del PDF).
+
+Para ejecutar:
+1. Descomprima la carpeta.
+2. Abra index.html con un navegador web.
+3. Pruebe las operaciones, el porcentaje, C, el teclado y la tecla Esc.
